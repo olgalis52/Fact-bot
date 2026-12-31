@@ -2,7 +2,7 @@ name: Daily Fact
 
 on:
   schedule:
-    - cron: '0 7 * * *'   # 7:00 UTC = ~8-9 утра по Нидерландам
+    - cron: '*/10 * * *'   # 7:00 UTC = ~8-9 утра по Нидерландам
   workflow_dispatch:       # кнопка «запустить сейчас» для теста
 
 jobs:
