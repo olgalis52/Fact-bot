@@ -110,14 +110,15 @@ async def cmd_math(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
 
 def run_serve():
+    
     app = Application.builder().token(BOT_TOKEN).build()
 
     app.add_handler(CommandHandler("start", cmd_start))
     app.add_handler(CommandHandler("fact", cmd_fact))
-    app.add_handler(CommandHandler(["physics", "физика"], cmd_physics))
-    app.add_handler(CommandHandler(["biology", "био"], cmd_biology))
-    app.add_handler(CommandHandler(["psychology", "псих"], cmd_psychology))
-    app.add_handler(CommandHandler(["math", "матем"], cmd_math))
+    app.add_handler(CommandHandler(["physics", "phys"], cmd_physics))
+    app.add_handler(CommandHandler(["biology", "bio"], cmd_biology))
+    app.add_handler(CommandHandler(["psychology", "psy"], cmd_psychology))
+    app.add_handler(CommandHandler(["math", "maths"], cmd_math))
 
     print("Бот слушает команды. Ctrl+C — остановить.")
     app.run_polling()
